@@ -42,6 +42,54 @@
 <div class="card-stack">
 <article class="card event-card">
   <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Apple</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://developer.apple.com/news/?topic=app-review" target="_blank" rel="noopener noreferrer">Apple Developer News — App Review</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-10-02</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_17755d00af6608710d5f1252" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P0-A</span><span class="tag domain">开发者平台</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_17755d00af6608710d5f1252/">macOS 完全磁盘访问权限控制措施更新</a></h3>
+<p class="event-summary">Apple 宣布将对 macOS 的“完全磁盘访问权限”（Full Disk Access）引入额外的控制措施。由于部分开发者滥用该权限导致用户隐私泄露风险增加，且 AI 代理的发展进一步放大了此类风险，Apple 将要求用户在授予应用该权限时必须采取非常明确的操作，以确保用户充分了解风险并做出知情决定。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>依赖“完全磁盘访问权限”的 Mac 应用（如备份、通信、AI 代理等）在获取该权限时将面临更严格的用户授权流程，可能导致授权转化率下降或需要重新设计权限请求交互；同时需确保应用不会滥用该权限访问无关的敏感数据，否则可能面临审核风险。</p></section>
+    <section><h4>需要行动</h4><p>1. 审查应用中“完全磁盘访问权限”的使用场景，确保仅用于核心功能且符合 Apple 隐私规范；2. 评估权限请求交互设计，准备适配未来更严格的明确授权流程；3. 检查应用是否存在过度收集或暴露用户敏感数据（如文件、邮件、浏览历史等）的行为并进行整改。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> Mac 客户端开发团队 / 隐私合规团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://developer.apple.com/news/?topic=app-review" target="_blank" rel="noopener noreferrer"><span>Apple Developer News — App Review</span><span aria-hidden="true">↗</span></a><a href="https://developer.apple.com/news/?id=p6zjojqw" target="_blank" rel="noopener noreferrer"><span>Apple Developer News</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Apple</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://developer.apple.com/news/?topic=app-review" target="_blank" rel="noopener noreferrer">Apple Developer News — App Review</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-10-01</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_f470410dfc5c7d18877a0368" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P0-A</span><span class="tag domain">开发者平台</span><span class="tag lifecycle">已正式发布</span></div>
+  <div class="date-strip">
+    <strong><small>截止</small>2027-02-01</strong>
+  </div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_f470410dfc5c7d18877a0368/">Developer ID 证书颁发机构 (Sub-CA) 即将过期及替换指南</a></h3>
+<p class="event-summary">Apple 宣布原 Developer ID Certification Authority (Sub-CA) 将于 2027 年 2 月 1 日过期，届时由该机构签发的证书将停止工作。开发者需检查受影响的证书，并从当前的 Developer ID Certification Authority (G2) 生成替换证书。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>若未及时替换证书并重新签名，使用受影响证书签名的 .pkg 安装包在 2027 年 2 月 1 日后将无法安装，直接影响 Mac 应用的正常分发与更新。</p></section>
+    <section><h4>需要行动</h4><p>检查现有证书是否受影响，生成新的 G2 Sub-CA 证书，并在 2027 年 2 月 1 日前使用新证书重新签名 .pkg 安装包。对于 Mac 应用的未来更新，需使用新证书签名并包含安全时间戳以进行公证。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 开发团队/安全团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://developer.apple.com/news/?topic=app-review" target="_blank" rel="noopener noreferrer"><span>Apple Developer News — App Review</span><span aria-hidden="true">↗</span></a><a href="https://developer.apple.com/news/?id=w4atic4c" target="_blank" rel="noopener noreferrer"><span>Apple Developer News</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Google Play</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://support.google.com/googleplay/android-developer/answer/17161464" target="_blank" rel="noopener noreferrer">Google Play Billing Choice Program</a>
+    <span aria-hidden="true">·</span>
+<span class="date-fallback">发布时间未明确 / 首次发现 2026-10-01</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_0599cc6fbd1680335f5f1f47" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P0-A</span><span class="tag domain">开发者平台</span><span class="tag lifecycle">2026-09-30 已生效</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_0599cc6fbd1680335f5f1f47/">Google Play 账单选择计划及新体验计划在澳日地区生效</a></h3>
+<p class="event-summary">Google Play 账单选择计划（Billing Choice Program）于2026年9月30日在澳大利亚和日本正式生效。同时，Games Level Up 和 Apps Experience 计划也于同日开放。开发者若提供应用内替代计费系统或引导用户至外部网页及预装支付应用，需集成账单选择 API。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>影响在澳大利亚和日本运营并提供应用内购买或订阅的开发者，需根据新规集成相应的计费选择 API 或遵循外部链接引导规范，涉及支付和商业化流程的合规调整。</p></section>
+    <section><h4>需要行动</h4><p>评估在澳日地区的业务是否涉及替代计费系统或外部链接引导，若是，需完成 Billing Choice API 的集成及条款接受，确保符合新计划要求。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 支付/商业化团队、研发团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://support.google.com/googleplay/android-developer/answer/17161464" target="_blank" rel="noopener noreferrer"><span>Google Play Billing Choice Program</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
     <div class="card-platforms"><span class="platform-badge">Google Play</span></div>
     <span aria-hidden="true">·</span>
     <a class="meta-source" href="https://support.google.com/googleplay/android-developer/answer/16373081" target="_blank" rel="noopener noreferrer">Google Play Policy Summary and Child Pages — PolicyBytes Hub</a>
@@ -755,51 +803,6 @@
   </div>
 <p class="event-owner"><strong>建议责任方</strong> 市场 / 增长 / 数据分析 / 技术支持</p>  <div class="card-source-links" aria-label="来源原文">
 <a href="https://developer.apple.com/help/app-store-connect/release-notes/" target="_blank" rel="noopener noreferrer"><span>App Store Connect Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">Google Play</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://support.google.com/googleplay/android-developer/answer/17068375?hl=en" target="_blank" rel="noopener noreferrer">Google Play Console Announcements</a>
-    <span aria-hidden="true">·</span>
-<span>发布 ≤2026-07-31</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_legacy-google-play-refund-protection-chargeback-2026-08-03" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P0-A</span><span class="tag domain">开发者平台</span><span class="tag lifecycle">2026-08-03 已生效</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_legacy-google-play-refund-protection-chargeback-2026-08-03/">Google Play Refund Protection 与 Chargeback 成本分担</a></h3>
-<p class="event-summary">对 2026-08-03 后下单的订单，开发者承担扣除 Play 服务费后的购买价及金融机构拒付手续费，Google 继续承担服务费；Review Refund API 已可选使用。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>退款与拒付成本从 Google 转移到开发者：2026-08-03 后的订单要承担扣除服务费后的购买价加拒付手续费，高退款率品类的实际到手收入会明显下滑。</p></section>
-    <section><h4>需要行动</h4><p>按历史退款率与拒付率测算新规下的成本增量并更新收入模型；评估接入 Review Refund API 以拦截可疑退款；同步收紧高风险地区与支付方式的风控。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> Android 研发 / 商店运营</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://support.google.com/googleplay/android-developer/answer/17068375?hl=en" target="_blank" rel="noopener noreferrer"><span>Google Play Console Announcements</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">Google</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://android-developers.googleblog.com/" target="_blank" rel="noopener noreferrer">Android Developers Blog</a>
-    <span aria-hidden="true">·</span>
-<span>发布 2026-07-29</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_11c9169940b9a1fd2d7bb0d7" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P0-A</span><span class="tag domain">开发者平台</span><span class="tag lifecycle">2026 年 8 月 已生效</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_11c9169940b9a1fd2d7bb0d7/">Google Play 将 Age Signals API 全球扩展至所有开发者</a></h3>
-<p class="event-summary">Google Play 宣布将 Age Signals API 从巴西扩展至澳大利亚和加拿大（2026年8月中旬），并于今年晚些时候全球上线。该 API 允许父母通过 Family Link 分享儿童年龄范围，开发者可据此调整应用内安全体验和内容，属于隐私保护工具。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>涉及儿童隐私与内容治理，开发者需集成 Age Signals API 以实现适龄内容分发，影响应用内容策略和安全设置。</p></section>
-    <section><h4>需要行动</h4><p>评估并集成 Play Age Signals API，根据年龄信号调整应用内容、功能和安全设置；关注澳大利亚和加拿大的上线时间，准备全球 rollout。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> 产品与合规团队</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://android-developers.googleblog.com/" target="_blank" rel="noopener noreferrer"><span>Android Developers Blog</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">Google</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://android-developers.googleblog.com/" target="_blank" rel="noopener noreferrer">Android Developers Blog</a>
-    <span aria-hidden="true">·</span>
-<span>发布 2026-07-29</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_db5c4bff860125a565f7650c" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P1</span><span class="tag domain">开发者平台</span><span class="tag lifecycle">已正式发布</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_db5c4bff860125a565f7650c/">Google Play 发布更安全、适龄体验相关政策</a></h3>
-<p class="event-summary">2026年7月29日，Google Play 产品管理副总裁 Paul Feng 发布博文，强调提供安全在线体验和保护用户免受伤害是首要任务，内容涉及在 Google Play 上提供更安全、适龄的体验。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>涉及儿童保护、内容治理及用户安全，可能影响应用的内容分级、年龄限制策略及合规要求，需关注后续具体政策细则。</p></section>
-    <section><h4>需要行动</h4><p>持续跟踪该博文后续链接或政策更新页面，评估是否涉及应用内容分级、年龄验证或儿童保护的具体合规要求，并提前准备应对方案。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> 合规与产品团队</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://android-developers.googleblog.com/" target="_blank" rel="noopener noreferrer"><span>Android Developers Blog</span><span aria-hidden="true">↗</span></a>  </div>
 </article></div><nav class="pagination" aria-label="开发者平台分页"><a href="/policy-radar/store/">1</a><span class="current" aria-current="page">2</span><a href="/policy-radar/store/page/3/">3</a><a href="/policy-radar/store/page/4/">4</a></nav><nav class="archives" aria-label="月度归档"><a href="/policy-radar/timeline/2026/12/">2026-12</a><a href="/policy-radar/timeline/2026/11/">2026-11</a><a href="/policy-radar/timeline/2026/10/">2026-10</a><a href="/policy-radar/timeline/2026/09/">2026-09</a><a href="/policy-radar/timeline/2026/08/">2026-08</a><a href="/policy-radar/timeline/2026/07/">2026-07</a><a href="/policy-radar/timeline/2026/06/">2026-06</a><a href="/policy-radar/timeline/2026/05/">2026-05</a><a href="/policy-radar/timeline/2026/04/">2026-04</a><a href="/policy-radar/timeline/2026/03/">2026-03</a><a href="/policy-radar/timeline/2026/02/">2026-02</a><a href="/policy-radar/timeline/2026/01/">2026-01</a><a href="/policy-radar/timeline/2025/12/">2025-12</a><a href="/policy-radar/timeline/2025/11/">2025-11</a><a href="/policy-radar/timeline/2025/10/">2025-10</a><a href="/policy-radar/timeline/2025/09/">2025-09</a><a href="/policy-radar/timeline/2025/07/">2025-07</a><a href="/policy-radar/timeline/2025/06/">2025-06</a><a href="/policy-radar/timeline/2025/04/">2025-04</a><a href="/policy-radar/timeline/2025/03/">2025-03</a><a href="/policy-radar/timeline/2025/02/">2025-02</a><a href="/policy-radar/timeline/2024/06/">2024-06</a><a href="/policy-radar/timeline/2024/04/">2024-04</a><a href="/policy-radar/timeline/2023/10/">2023-10</a><a href="/policy-radar/timeline/2023/07/">2023-07</a><a href="/policy-radar/timeline/2022/07/">2022-07</a><a href="/policy-radar/timeline/2022/05/">2022-05</a><a href="/policy-radar/timeline/2022/04/">2022-04</a><a href="/policy-radar/timeline/2021/07/">2021-07</a><a href="/policy-radar/timeline/2021/03/">2021-03</a><a href="/policy-radar/timeline/2020/07/">2020-07</a><a href="/policy-radar/timeline/2020/04/">2020-04</a><a href="/policy-radar/timeline/2018/10/">2018-10</a></nav>  <footer class="site-footer">© 2026 AM-TEAM-2026 · 保留所有权利 · <a href="/policy-radar/terms/">版权与使用条款</a></footer>
 </main>
 <script src="/policy-radar/assets/event-status.js" defer></script></body>
