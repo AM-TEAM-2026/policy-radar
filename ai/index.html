@@ -46,6 +46,51 @@
     <span aria-hidden="true">·</span>
     <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
     <span aria-hidden="true">·</span>
+<span>发布 2026-12-18</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_698951607d66987b92193e22" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_698951607d66987b92193e22/">Claude API 等服务 TLS 证书将更改为 P-384 密钥并未来要求 TLS 1.3</a></h3>
+<p class="event-summary">Anthropic 宣布 Claude API、Claude Console 和 claude.ai 的 TLS 证书将更改为 P-384 密钥，且未来 Claude API 将强制要求 TLS 1.3。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>使用 TLS 1.2 且不支持 P-384 的客户端或代理可能会遇到 TLS 握手错误，导致连接失败。</p></section>
+    <section><h4>需要行动</h4><p>检查客户端或代理配置，启用 TLS 1.3 或 P-384 支持；若使用了证书固定（certificate pinning），需检查并更新证书固定配置。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 技术/安全团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">Anthropic Newsroom</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-12-18</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_fd3e8c4dac3b457a38522df4" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_fd3e8c4dac3b457a38522df4/">Anthropic宣布扩展AI研究安全措施并限制下一代Opus模型预训练</a></h3>
+<p class="event-summary">Anthropic负责任扩展官宣布，公司将扩展对AI研究的安全措施，阻止对下一代Opus模型的预训练研究，并减缓Claude在LLM研发方面的改进速度。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>限制了特定AI模型的预训练研究，减缓了模型能力的提升速度，可能影响后续新模型的发布节奏和能力表现。</p></section>
+    <section><h4>需要行动</h4><p>关注Anthropic后续模型发布计划及能力更新，评估其对现有基于Claude模型的应用或服务的潜在影响。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> AI产品/研发团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer"><span>Anthropic Newsroom</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-12-18</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_6b51647ad5604b5a2e7d2c96" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_6b51647ad5604b5a2e7d2c96/">组织插件 Git 同步更新支持等待内容扫描</a></h3>
+<p class="event-summary">组织拥有的插件在进行 Git 同步更新时，可等待内容扫描完成，期间成员继续使用当前版本。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>Plugins API 中若将最新版本直接视为已提供服务，可能会导致逻辑错误或提供未扫描的内容。</p></section>
+    <section><h4>需要行动</h4><p>更新 Plugins API 代码，确保正确处理等待内容扫描的版本状态，不将未扫描完成的最新版本视为已提供服务。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 研发团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
+    <span aria-hidden="true">·</span>
 <span>发布 2026-12-17</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_025898856c5fa58ff438a06d" data-version="1" hidden></div>  </div>
   <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
   <h3><a class="card-title-link" href="/policy-radar/events/evt_025898856c5fa58ff438a06d/">Anthropic 推出 Enterprise Frontier Safeguards (EFS) Beta 版供获批公司向客户提供</a></h3>
@@ -745,51 +790,6 @@
   </div>
 <p class="event-owner"><strong>建议责任方</strong> 合规与法务团队</p>  <div class="card-source-links" aria-label="来源原文">
 <a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer"><span>Anthropic Newsroom</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
-    <span aria-hidden="true">·</span>
-<span>发布 2026-10-07</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_d9c6caef02d6c3ffac27fbf6" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_d9c6caef02d6c3ffac27fbf6/">Claude Managed Agents受限网络环境将allowed_hosts应用于Web工具</a></h3>
-<p class="event-summary">在受限网络环境中，allowed_hosts配置现在同样应用于web_search和web_fetch工具。不匹配的域名将被拦截或忽略。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>加强了Agent的网络访问控制和安全边界，防止Agent访问未授权的域名。</p></section>
-    <section><h4>需要行动</h4><p>检查并更新受限网络环境中的allowed_hosts配置，确保包含Agent需要访问的合法域名，避免工具调用报错。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> 安全团队</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
-    <span aria-hidden="true">·</span>
-<span>发布 2026-10-07</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_9c271bb807720f530dd6c1e6" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_9c271bb807720f530dd6c1e6/">Claude Managed Agents增强web_fetch工具安全限制以防数据泄露</a></h3>
-<p class="event-summary">在Claude Managed Agents中，web_fetch工具现仅允许获取会话上下文中已出现的URL，以防止数据外泄风险。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>提升了Agent环境的数据安全性，限制了Agent随意抓取外部URL的能力，降低了隐私和数据泄露风险。</p></section>
-    <section><h4>需要行动</h4><p>在开发Agent时，若需Agent抓取特定URL，必须通过user.message事件将该URL作为文本发送，确保其出现在会话上下文中。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> 安全团队</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://status.claude.com/" target="_blank" rel="noopener noreferrer">Claude Status</a>
-    <span aria-hidden="true">·</span>
-<span>发布 2026-10-07</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_6cae9812f17bc649ae460cad" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_6cae9812f17bc649ae460cad/">Claude 支出限制错误导致部分组织被暂停问题已解决</a></h3>
-<p class="event-summary">部分组织因达到支出限制（spend limit）被错误暂停，导致 Claude API、Claude.ai 等服务拒绝请求。该问题已于 2026 年 10 月 7 日 21:23 UTC 解决。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>受影响组织的 API 请求被拒绝，导致服务中断和业务流程受阻。</p></section>
-    <section><h4>需要行动</h4><p>确认服务已恢复，检查被错误暂停的组织是否已自动恢复，并监控后续账单和请求状态。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> 平台运营/技术支持</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://status.claude.com/" target="_blank" rel="noopener noreferrer"><span>Claude Status</span><span aria-hidden="true">↗</span></a>  </div>
 </article></div><nav class="pagination" aria-label="AI分页"><span class="current" aria-current="page">1</span><a href="/policy-radar/ai/page/2/">2</a></nav><nav class="archives" aria-label="月度归档"><a href="/policy-radar/timeline/2026/12/">2026-12</a><a href="/policy-radar/timeline/2026/11/">2026-11</a><a href="/policy-radar/timeline/2026/10/">2026-10</a><a href="/policy-radar/timeline/2026/09/">2026-09</a><a href="/policy-radar/timeline/2026/08/">2026-08</a><a href="/policy-radar/timeline/2026/07/">2026-07</a><a href="/policy-radar/timeline/2026/06/">2026-06</a><a href="/policy-radar/timeline/2026/05/">2026-05</a><a href="/policy-radar/timeline/2026/04/">2026-04</a><a href="/policy-radar/timeline/2026/03/">2026-03</a><a href="/policy-radar/timeline/2026/02/">2026-02</a><a href="/policy-radar/timeline/2026/01/">2026-01</a><a href="/policy-radar/timeline/2025/12/">2025-12</a><a href="/policy-radar/timeline/2025/11/">2025-11</a><a href="/policy-radar/timeline/2025/10/">2025-10</a><a href="/policy-radar/timeline/2025/09/">2025-09</a><a href="/policy-radar/timeline/2025/07/">2025-07</a><a href="/policy-radar/timeline/2025/06/">2025-06</a><a href="/policy-radar/timeline/2025/04/">2025-04</a><a href="/policy-radar/timeline/2025/03/">2025-03</a><a href="/policy-radar/timeline/2025/02/">2025-02</a><a href="/policy-radar/timeline/2024/06/">2024-06</a><a href="/policy-radar/timeline/2024/04/">2024-04</a><a href="/policy-radar/timeline/2023/10/">2023-10</a><a href="/policy-radar/timeline/2023/07/">2023-07</a><a href="/policy-radar/timeline/2022/07/">2022-07</a><a href="/policy-radar/timeline/2022/05/">2022-05</a><a href="/policy-radar/timeline/2022/04/">2022-04</a><a href="/policy-radar/timeline/2021/07/">2021-07</a><a href="/policy-radar/timeline/2021/03/">2021-03</a><a href="/policy-radar/timeline/2020/07/">2020-07</a><a href="/policy-radar/timeline/2020/04/">2020-04</a><a href="/policy-radar/timeline/2018/10/">2018-10</a></nav>  <footer class="site-footer">© 2026 AM-TEAM-2026 · 保留所有权利 · <a href="/policy-radar/terms/">版权与使用条款</a></footer>
 </main>
 <script src="/policy-radar/assets/event-status.js" defer></script></body>

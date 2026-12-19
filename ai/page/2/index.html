@@ -46,6 +46,51 @@
     <span aria-hidden="true">·</span>
     <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
     <span aria-hidden="true">·</span>
+<span>发布 2026-10-07</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_d9c6caef02d6c3ffac27fbf6" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_d9c6caef02d6c3ffac27fbf6/">Claude Managed Agents受限网络环境将allowed_hosts应用于Web工具</a></h3>
+<p class="event-summary">在受限网络环境中，allowed_hosts配置现在同样应用于web_search和web_fetch工具。不匹配的域名将被拦截或忽略。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>加强了Agent的网络访问控制和安全边界，防止Agent访问未授权的域名。</p></section>
+    <section><h4>需要行动</h4><p>检查并更新受限网络环境中的allowed_hosts配置，确保包含Agent需要访问的合法域名，避免工具调用报错。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 安全团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-10-07</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_9c271bb807720f530dd6c1e6" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_9c271bb807720f530dd6c1e6/">Claude Managed Agents增强web_fetch工具安全限制以防数据泄露</a></h3>
+<p class="event-summary">在Claude Managed Agents中，web_fetch工具现仅允许获取会话上下文中已出现的URL，以防止数据外泄风险。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>提升了Agent环境的数据安全性，限制了Agent随意抓取外部URL的能力，降低了隐私和数据泄露风险。</p></section>
+    <section><h4>需要行动</h4><p>在开发Agent时，若需Agent抓取特定URL，必须通过user.message事件将该URL作为文本发送，确保其出现在会话上下文中。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 安全团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://status.claude.com/" target="_blank" rel="noopener noreferrer">Claude Status</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-10-07</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_6cae9812f17bc649ae460cad" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_6cae9812f17bc649ae460cad/">Claude 支出限制错误导致部分组织被暂停问题已解决</a></h3>
+<p class="event-summary">部分组织因达到支出限制（spend limit）被错误暂停，导致 Claude API、Claude.ai 等服务拒绝请求。该问题已于 2026 年 10 月 7 日 21:23 UTC 解决。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>受影响组织的 API 请求被拒绝，导致服务中断和业务流程受阻。</p></section>
+    <section><h4>需要行动</h4><p>确认服务已恢复，检查被错误暂停的组织是否已自动恢复，并监控后续账单和请求状态。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 平台运营/技术支持</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://status.claude.com/" target="_blank" rel="noopener noreferrer"><span>Claude Status</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
+    <span aria-hidden="true">·</span>
 <span>发布 2026-10-07</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_3836765fadfc4bb1f5546cd4" data-version="1" hidden></div>  </div>
   <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
   <h3><a class="card-title-link" href="/policy-radar/events/evt_3836765fadfc4bb1f5546cd4/">Claude Max和Team订阅计划新增月度API额度</a></h3>
