@@ -44,6 +44,51 @@
   <div class="event-meta">
     <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
     <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-10-21</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_44799adb6b707b6d96df209a" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_44799adb6b707b6d96df209a/">API 新增用户资料执法状态字段以支持账号安全管理</a></h3>
+<p class="event-summary">Anthropic 在 API 中为 user profiles 新增 enforcement_status 和 enforcement_actions 字段，允许开发者查看最终客户是否被 Anthropic 限制或封禁，并支持通过 enforcement_status[] 进行过滤。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>开发者能够实时监控最终客户的账号合规与安全状态，及时识别并处理被平台封禁或限制的高风险用户，提升账号安全与内容治理能力。</p></section>
+    <section><h4>需要行动</h4><p>升级 API 版本至 2026-10-21，在用户管理逻辑中集成 enforcement_status 和 enforcement_actions 字段的读取与校验，对受限或封禁用户执行相应的业务拦截或提示。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 研发/安全团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">OpenAI</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener noreferrer">OpenAI API Changelog</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-10-21</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_78e47547f95a19408f400977" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_78e47547f95a19408f400977/">OpenAI 平台新增项目服务层级选择与组织限制功能</a></h3>
+<p class="event-summary">OpenAI 平台设置中新增服务层级选择功能，允许为项目指定服务层级；同时组织设置可限制所有项目使用的服务层级。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>组织管理员能够更精细地控制各项目所使用的服务层级，有助于优化成本与资源分配。</p></section>
+    <section><h4>需要行动</h4><p>组织管理员需评估业务需求，在平台设置中为项目配置合适的服务层级或设置组织级别的层级限制。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 账号与订阅管理团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener noreferrer"><span>OpenAI API Changelog</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-10-15</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_27b6623b01a056207dec2acc" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_27b6623b01a056207dec2acc/">Compliance API 新增获取用户自定义指令功能</a></h3>
+<p class="event-summary">2026年10月15日，Compliance API 新增支持返回组织成员在 claude.ai 和 Cowork 中保存的自定义指令文本，该功能处于 Claude Enterprise 组织的 Beta 阶段。需使用 Compliance Access Key 和 read:compliance_user_data 权限调用。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>企业合规和隐私管理团队可通过 API 获取并审查员工为 AI 设置的自定义指令，有助于加强内部数据安全和合规审计，但需确保数据收集符合隐私政策。</p></section>
+    <section><h4>需要行动</h4><p>评估是否需要在现有的合规审计流程中集成该 API 端点，并确认数据收集范围是否符合当地隐私法规及企业内部政策。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 合规与隐私团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
     <a class="meta-source" href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer">Anthropic Newsroom</a>
     <span aria-hidden="true">·</span>
 <span>发布 2026-10-15</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_54cb8a107d821a51f76eef06" data-version="1" hidden></div>  </div>

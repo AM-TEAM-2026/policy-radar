@@ -46,6 +46,51 @@
     <span aria-hidden="true">·</span>
     <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
     <span aria-hidden="true">·</span>
+<span>发布 2026-12-22</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_5cb39917ed3b62e0c7292466" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_5cb39917ed3b62e0c7292466/">Claude Enterprise 成本报告 API 字段允许为空及生成时间调整</a></h3>
+<p class="event-summary">Usage and Cost Analytics API 和 Claude Enterprise Analytics API 中的 model、product 和 context_window 字段现允许为 null。报告现在会在月中显示部分成本，2026年11月和12月的总计可能高于之前保存的报告。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>开发者需更新集成以接受 null 值，并重新拉取11月和12月数据，否则可能导致数据解析错误或成本统计不准确。</p></section>
+    <section><h4>需要行动</h4><p>更新 API 集成代码以处理 null 值；重新请求 2026 年 11 月和 12 月的成本报告数据并替换本地记录。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 研发/财务</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-12-22</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_b2a7273f8a7d1dbd64662699" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_b2a7273f8a7d1dbd64662699/">Claude Tag API 新增管理凭证与域名访问控制功能</a></h3>
+<p class="event-summary">Claude Tag API 现支持管理 Claude Tag Bundle 的服务凭证及允许或阻止的域名。该端点处于 beta 阶段，需使用特定 beta header。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>Enterprise 组织可通过 API 自动化管理凭证和域名访问控制，提升安全配置效率。</p></section>
+    <section><h4>需要行动</h4><p>如需通过 API 管理凭证和域名，可引入新的 beta 端点及相应 header 进行集成。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 研发/安全</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">OpenAI</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://openai.com/news/" target="_blank" rel="noopener noreferrer">OpenAI News</a>
+    <span aria-hidden="true">·</span>
+<span>发布 2026-12-22</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_525903f1edb57b488c5247a2" data-version="1" hidden></div>  </div>
+  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
+  <h3><a class="card-title-link" href="/policy-radar/events/evt_525903f1edb57b488c5247a2/">OpenAI 更新安全案例处理方法</a></h3>
+<p class="event-summary">OpenAI 发布了关于其安全案例（safety cases）处理方法的更新，涉及安全与对齐（Safety and Alignment）领域的规范调整。</p>  <div class="impact-action">
+    <section><h4>业务影响</h4><p>涉及 AI 模型的安全评估与对齐标准，可能影响基于 OpenAI 模型开发的应用的安全合规要求及内容治理策略。</p></section>
+    <section><h4>需要行动</h4><p>关注 OpenAI 安全案例的最新标准与要求，评估并调整自身产品的安全合规及内容治理策略以符合最新规范。</p></section>
+  </div>
+<p class="event-owner"><strong>建议责任方</strong> 安全合规团队</p>  <div class="card-source-links" aria-label="来源原文">
+<a href="https://openai.com/news/" target="_blank" rel="noopener noreferrer"><span>OpenAI News</span><span aria-hidden="true">↗</span></a>  </div>
+</article><article class="card event-card">
+  <div class="event-meta">
+    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
+    <span aria-hidden="true">·</span>
+    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
+    <span aria-hidden="true">·</span>
 <span>发布 2026-12-21</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_fa1089835f1423a3996abc57" data-version="1" hidden></div>  </div>
   <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
   <h3><a class="card-title-link" href="/policy-radar/events/evt_fa1089835f1423a3996abc57/">Claude Opus 5.6 发布及数据保留与定价更新</a></h3>
@@ -745,51 +790,6 @@
   </div>
 <p class="event-owner"><strong>建议责任方</strong> 安全与合规团队、企业IT架构团队</p>  <div class="card-source-links" aria-label="来源原文">
 <a href="https://www.anthropic.com/news" target="_blank" rel="noopener noreferrer"><span>Anthropic Newsroom</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
-    <span aria-hidden="true">·</span>
-<span>发布 2026-10-21</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_44799adb6b707b6d96df209a" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_44799adb6b707b6d96df209a/">API 新增用户资料执法状态字段以支持账号安全管理</a></h3>
-<p class="event-summary">Anthropic 在 API 中为 user profiles 新增 enforcement_status 和 enforcement_actions 字段，允许开发者查看最终客户是否被 Anthropic 限制或封禁，并支持通过 enforcement_status[] 进行过滤。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>开发者能够实时监控最终客户的账号合规与安全状态，及时识别并处理被平台封禁或限制的高风险用户，提升账号安全与内容治理能力。</p></section>
-    <section><h4>需要行动</h4><p>升级 API 版本至 2026-10-21，在用户管理逻辑中集成 enforcement_status 和 enforcement_actions 字段的读取与校验，对受限或封禁用户执行相应的业务拦截或提示。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> 研发/安全团队</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">OpenAI</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener noreferrer">OpenAI API Changelog</a>
-    <span aria-hidden="true">·</span>
-<span>发布 2026-10-21</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_78e47547f95a19408f400977" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_78e47547f95a19408f400977/">OpenAI 平台新增项目服务层级选择与组织限制功能</a></h3>
-<p class="event-summary">OpenAI 平台设置中新增服务层级选择功能，允许为项目指定服务层级；同时组织设置可限制所有项目使用的服务层级。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>组织管理员能够更精细地控制各项目所使用的服务层级，有助于优化成本与资源分配。</p></section>
-    <section><h4>需要行动</h4><p>组织管理员需评估业务需求，在平台设置中为项目配置合适的服务层级或设置组织级别的层级限制。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> 账号与订阅管理团队</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener noreferrer"><span>OpenAI API Changelog</span><span aria-hidden="true">↗</span></a>  </div>
-</article><article class="card event-card">
-  <div class="event-meta">
-    <div class="card-platforms"><span class="platform-badge">Anthropic</span></div>
-    <span aria-hidden="true">·</span>
-    <a class="meta-source" href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer">Anthropic API Release Notes</a>
-    <span aria-hidden="true">·</span>
-<span>发布 2026-10-15</span><span class="confirmed-badge">官方确认</span><div class="event-status" data-event-status data-event-id="evt_27b6623b01a056207dec2acc" data-version="1" hidden></div>  </div>
-  <div class="card-meta"><span class="tag priority">P4</span><span class="tag domain">AI</span><span class="tag lifecycle">已正式发布</span></div>
-  <h3><a class="card-title-link" href="/policy-radar/events/evt_27b6623b01a056207dec2acc/">Compliance API 新增获取用户自定义指令功能</a></h3>
-<p class="event-summary">2026年10月15日，Compliance API 新增支持返回组织成员在 claude.ai 和 Cowork 中保存的自定义指令文本，该功能处于 Claude Enterprise 组织的 Beta 阶段。需使用 Compliance Access Key 和 read:compliance_user_data 权限调用。</p>  <div class="impact-action">
-    <section><h4>业务影响</h4><p>企业合规和隐私管理团队可通过 API 获取并审查员工为 AI 设置的自定义指令，有助于加强内部数据安全和合规审计，但需确保数据收集符合隐私政策。</p></section>
-    <section><h4>需要行动</h4><p>评估是否需要在现有的合规审计流程中集成该 API 端点，并确认数据收集范围是否符合当地隐私法规及企业内部政策。</p></section>
-  </div>
-<p class="event-owner"><strong>建议责任方</strong> 合规与隐私团队</p>  <div class="card-source-links" aria-label="来源原文">
-<a href="https://docs.anthropic.com/en/release-notes/api" target="_blank" rel="noopener noreferrer"><span>Anthropic API Release Notes</span><span aria-hidden="true">↗</span></a>  </div>
 </article></div><nav class="pagination" aria-label="AI分页"><span class="current" aria-current="page">1</span><a href="/policy-radar/ai/page/2/">2</a></nav><nav class="archives" aria-label="月度归档"><a href="/policy-radar/timeline/2026/12/">2026-12</a><a href="/policy-radar/timeline/2026/11/">2026-11</a><a href="/policy-radar/timeline/2026/10/">2026-10</a><a href="/policy-radar/timeline/2026/09/">2026-09</a><a href="/policy-radar/timeline/2026/08/">2026-08</a><a href="/policy-radar/timeline/2026/07/">2026-07</a><a href="/policy-radar/timeline/2026/06/">2026-06</a><a href="/policy-radar/timeline/2026/05/">2026-05</a><a href="/policy-radar/timeline/2026/04/">2026-04</a><a href="/policy-radar/timeline/2026/03/">2026-03</a><a href="/policy-radar/timeline/2026/02/">2026-02</a><a href="/policy-radar/timeline/2026/01/">2026-01</a><a href="/policy-radar/timeline/2025/12/">2025-12</a><a href="/policy-radar/timeline/2025/11/">2025-11</a><a href="/policy-radar/timeline/2025/10/">2025-10</a><a href="/policy-radar/timeline/2025/09/">2025-09</a><a href="/policy-radar/timeline/2025/07/">2025-07</a><a href="/policy-radar/timeline/2025/06/">2025-06</a><a href="/policy-radar/timeline/2025/04/">2025-04</a><a href="/policy-radar/timeline/2025/03/">2025-03</a><a href="/policy-radar/timeline/2025/02/">2025-02</a><a href="/policy-radar/timeline/2024/06/">2024-06</a><a href="/policy-radar/timeline/2024/04/">2024-04</a><a href="/policy-radar/timeline/2023/10/">2023-10</a><a href="/policy-radar/timeline/2023/07/">2023-07</a><a href="/policy-radar/timeline/2022/07/">2022-07</a><a href="/policy-radar/timeline/2022/05/">2022-05</a><a href="/policy-radar/timeline/2022/04/">2022-04</a><a href="/policy-radar/timeline/2021/07/">2021-07</a><a href="/policy-radar/timeline/2021/03/">2021-03</a><a href="/policy-radar/timeline/2020/07/">2020-07</a><a href="/policy-radar/timeline/2020/04/">2020-04</a><a href="/policy-radar/timeline/2018/10/">2018-10</a></nav>  <footer class="site-footer">© 2026 AM-TEAM-2026 · 保留所有权利 · <a href="/policy-radar/terms/">版权与使用条款</a></footer>
 </main>
 <script src="/policy-radar/assets/event-status.js" defer></script></body>
