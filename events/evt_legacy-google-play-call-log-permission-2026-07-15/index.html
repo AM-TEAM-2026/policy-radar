@@ -32,7 +32,7 @@
         <summary>时间线 ▾</summary>
         <div class="nav-menu">
           <a href="/policy-radar/timeline/">全部</a>
-<a href="/policy-radar/store/"><span>开发者平台</span><span class="nav-badge">4</span></a><a href="/policy-radar/ua/"><span>买量</span><span class="nav-badge">2</span></a><a href="/policy-radar/iaa/"><span>广告变现</span></a><a href="/policy-radar/thirdpayment/"><span>三方支付</span><span class="nav-badge">5</span></a><a href="/policy-radar/ai/"><span>AI</span></a><a href="/policy-radar/regulatory/"><span>监管</span><span class="nav-badge">1</span></a><a href="/policy-radar/others/"><span>其他</span></a>        </div>
+<a href="/policy-radar/store/"><span>开发者平台</span><span class="nav-badge">6</span></a><a href="/policy-radar/ua/"><span>买量</span><span class="nav-badge">2</span></a><a href="/policy-radar/iaa/"><span>广告变现</span></a><a href="/policy-radar/thirdpayment/"><span>三方支付</span></a><a href="/policy-radar/ai/"><span>AI</span></a><a href="/policy-radar/regulatory/"><span>监管</span></a><a href="/policy-radar/others/"><span>其他</span></a>        </div>
       </details>
       <a href="/policy-radar/sources/">来源状态</a>
 <div class="status-auth" data-status-auth data-log-url="/policy-radar/log/" hidden></div>    </nav>
@@ -43,7 +43,7 @@
 <div class="detail-grid"><div><h2>事实摘要</h2><p>SMS and Call Log Permissions 政策把 READ_SMS / READ_CALL_LOG 等权限限定在默认短信、默认电话或 Assistant 处理程序，以及少数经 Google Play 审核批准的例外核心用途。2026-07-15 公告移除了「来电账号验证」这一例外，自 2027-01-27 起该用途不再允许申请 READ_CALL_LOG。完整演进见下方版本历史。</p></div><div><h2>业务影响</h2><p>短信与通话记录两类权限受同一条政策约束。「来电账号验证」是过去很多工具类和社交类应用拿到通话记录权限的唯一理由，例外取消后到期未改会直接失去权限；短信侧则要确认用途是否落在经批准的例外内，否则可能失去权限或被下架。</p></div><div><h2>需要行动</h2><p>盘点应用对 READ_SMS 与 READ_CALL_LOG 的实际用途；短信侧不属于默认处理程序的改用 SMS Retriever API 等替代方案；通话记录侧在 2027-01-27 前改造为不依赖通话记录的验证方式，并准备相关功能的降级方案。</p></div><div><h2>建议责任方</h2><p>Android 研发 / 商店运营</p></div></div>
 <section class="event-section"><h2>版本历史</h2><div class="milestones version-history"><div class="milestone"><strong>2018 年 10 月 · Google Play 首次限制短信与通话记录权限 · 公告</strong><span>首次收录：未标注生效日 · 在用户数据与权限政策更新中首次限制通话记录与短信权限的使用</span><a href="https://support.google.com/googleplay/android-developer/answer/14554578?hl=en" target="_blank" rel="noopener noreferrer">对应来源 ↗</a></div><div class="milestone"><strong>2020-11-11 · 公告</strong><span>给出可接受用途的完整口径，涵盖企业 CRM 应用与默认处理程序 · 生效日：未标注 → 2020-12-16</span><a href="https://support.google.com/googleplay/android-developer/answer/14554899?hl=en" target="_blank" rel="noopener noreferrer">对应来源 ↗</a></div><div class="milestone"><strong>2026-07-15 · 公告</strong><span>移除「来电账号验证」例外，该用途不再允许申请 READ_CALL_LOG · 生效日：2020-12-16 → 2027-01-27</span><a href="https://support.google.com/googleplay/android-developer/answer/17134731?hl=en" target="_blank" rel="noopener noreferrer">对应来源 ↗</a></div></div></section>
 <section class="event-section"><h2>来源</h2><div class="source-links"><a href="https://support.google.com/googleplay/android-developer/answer/10208820?hl=en" target="_blank" rel="noopener noreferrer">Google Play Console Announcements ↗</a></div></section>
-  <footer class="site-footer">© 2026 AM-TEAM-2026 · 保留所有权利 · <a href="/policy-radar/terms/">版权与使用条款</a></footer>
+  <footer class="site-footer">© 2027 AM-TEAM-2026 · 保留所有权利 · <a href="/policy-radar/terms/">版权与使用条款</a></footer>
 </main>
 <script src="/policy-radar/assets/event-status.js" defer></script></body>
 </html>
